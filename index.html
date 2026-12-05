@@ -7959,6 +7959,176 @@ setTimeout(
   else {launch();productMotion()}
 })();
 </script>
+<!-- ===== RAVO THEMES: вставить ОДИН РАЗ прямо перед </body> ===== -->
+<style id="ravo-theme-css">
+html[data-theme="light"]{
+  --bg:#fcf4f2;--surface:#fffaf8;--surface2:#f8e8ea;--text:#3a2530;--muted:#9c8089;
+  --border:#f0dadf;--accent-bg:linear-gradient(135deg,#e07a9f,#c9527f);--accent-ink:#fff;
+  --accent:#c9527f;--hero:linear-gradient(135deg,#eaa7be 0%,#d9668e 100%);--gold:#fff0f5;
+  --tint:#fde7ee;--tint-ink:#a84268;--shadow:0 6px 22px rgba(201,82,127,.10);--bar:rgba(255,250,248,.92);
+  color-scheme:light;
+}
+html[data-theme="dark"]{
+  --bg:#120c1c;--surface:#1d1430;--surface2:#2a1d44;--text:#f3ecff;--muted:#9d8fba;
+  --border:#33264f;--accent-bg:linear-gradient(135deg,#ac90ff,#f08fc0);--accent-ink:#1a1028;
+  --accent:#b79cff;--hero:linear-gradient(135deg,#2a1a4a 0%,#4c2a74 60%,#7b3c92 100%);--gold:#d9c6ff;
+  --tint:#2c1f47;--tint-ink:#d9c6ff;--shadow:0 8px 28px rgba(0,0,0,.35),0 0 24px rgba(172,144,255,.06);--bar:rgba(24,16,40,.92);
+  color-scheme:dark;
+}
+html.rt-anim *,html.rt-anim *::before,html.rt-anim *::after{
+  transition:background-color .45s ease,color .45s ease,border-color .45s ease,box-shadow .45s ease,fill .45s ease!important}
 
+html[data-theme] body{background:var(--bg);color:var(--text)}
+html[data-theme] .header,html[data-theme] .bottom-nav{background:var(--bar);border-color:var(--border)}
+html[data-theme] .logo-name,html[data-theme] .section-title,html[data-theme] .page-title,html[data-theme] .product-name,
+html[data-theme] .cart-name,html[data-theme] .detail-name,html[data-theme] .detail-price,html[data-theme] .product-price,
+html[data-theme] .cart-price,html[data-theme] .cart-total,html[data-theme] .cart-total-row,html[data-theme] .profile-item-title,
+html[data-theme] .empty-title,html[data-theme] .modal-title,html[data-theme] .order-number,html[data-theme] .order-total,
+html[data-theme] .ravo-v3-level-name,html[data-theme] .ravo-v3-task-title,html[data-theme] .ravo-v3-ach-title,
+html[data-theme] .ravo-v3-setting-title,html[data-theme] .characteristics h3,html[data-theme] .characteristic span:last-child,
+html[data-theme] .form-label+*,html[data-theme] .ravo-task-title,html[data-theme] .ravo-drop-title+*{color:var(--text)}
+html[data-theme] .page-subtitle,html[data-theme] .product-category,html[data-theme] .profile-item-sub,html[data-theme] .empty-text,
+html[data-theme] .ravo-v3-setting-sub,html[data-theme] .detail-category,html[data-theme] .detail-description,
+html[data-theme] .characteristic span:first-child,html[data-theme] .form-label,html[data-theme] .order-date,
+html[data-theme] .ravo-v3-level-bottom,html[data-theme] .ravo-v3-kicker,html[data-theme] .ravo-v3-section-label,
+html[data-theme] .ravo-task-text,html[data-theme] .nav-btn,html[data-theme] .arrow,html[data-theme] .search-clear,
+html[data-theme] [style*="color:#777"],html[data-theme] [style*="color:#888"],html[data-theme] [style*="color:#999"]{color:var(--muted)!important}
+
+/* поверхности */
+html[data-theme] .product-card,html[data-theme] .cart-item,html[data-theme] .cart-bottom,html[data-theme] .profile-card,
+html[data-theme] .profile-item,html[data-theme] .empty,html[data-theme] .order-card,html[data-theme] .modal-box,
+html[data-theme] .modal-head,html[data-theme] .ravo-v3-level,html[data-theme] .ravo-v3-achievements,
+html[data-theme] .ravo-v3-settings-group,html[data-theme] .ravo-v3-setting,html[data-theme] .fav-chip,
+html[data-theme] .fav-empty,html[data-theme] .pickup-point,html[data-theme] .category,html[data-theme] #ravoTask,
+html[data-theme] #ravoLevel,html[data-theme] .flash-card{background:var(--surface);color:var(--text);border-color:var(--border)}
+html[data-theme] .product-card,html[data-theme] .cart-item,html[data-theme] .order-card,html[data-theme] .ravo-v3-level,
+html[data-theme] .ravo-v3-achievements,html[data-theme] #ravoTask,html[data-theme] #ravoLevel{box-shadow:var(--shadow)}
+html[data-theme] .profile-item,html[data-theme] .ravo-v3-setting,html[data-theme] .characteristic,
+html[data-theme] .order-item-row,html[data-theme] .modal-head{border-color:var(--border)}
+html[data-theme] .ravo-v3-task{background:var(--tint);border-color:var(--border);color:var(--text)}
+html[data-theme] .search input,html[data-theme] .details-btn,html[data-theme] .qty button,html[data-theme] .profile-icon,
+html[data-theme] .ravo-v3-setting-icon,html[data-theme] .close,html[data-theme] .secondary-btn,html[data-theme] .form-input,
+html[data-theme] .bonus-checkout,html[data-theme] .delivery-info,html[data-theme] .order-items,html[data-theme] .order-delivery,
+html[data-theme] .saved-card-empty,html[data-theme] .delivery-tab:not(.active),html[data-theme] .avatar-choice,
+html[data-theme] .cart-image,html[data-theme] .product-image,html[data-theme] .product-detail-cover,html[data-theme] .flash-image,
+html[data-theme] .order-item-img,html[data-theme] .saved-card-btn.secondary,html[data-theme] .fav-action-light,
+html[data-theme] .ravo-v3-ach,html[data-theme] .bonus-input,html[data-theme] .ravo-v3-bar,html[data-theme] .ravo-progress,
+html[data-theme] .ravo-level-bar,html[data-theme] .ravo-v3-task-dot,html[data-theme] [style*="background:#f7f7f7"]{
+  background:var(--surface2)!important;color:var(--text);border-color:var(--border)}
+html[data-theme] .form-input::placeholder,html[data-theme] .search input::placeholder{color:var(--muted)}
+html[data-theme] .form-input:focus{border-color:var(--accent)}
+html[data-theme] .search input:focus{background:var(--surface)}
+html[data-theme] .demo-note,html[data-theme] .demo-code,html[data-theme] .bonus-earned-preview,
+html[data-theme] .ravo-v3-ach.unlocked,html[data-theme] .fav-chip.flash{background:var(--tint)!important;color:var(--tint-ink)!important}
+html[data-theme] .ravo-v3-task-dot.done,html[data-theme] .ravo-v3-ach.unlocked{box-shadow:none}
+html[data-theme] .ravo-v3-task-dot.done{background:var(--accent)!important}
+
+/* крупные цветные блоки */
+html[data-theme] .hero,html[data-theme] .flash-section,html[data-theme] .profile-top,html[data-theme] .bonus-box,
+html[data-theme] .profile-v3-hero,html[data-theme] .saved-card,html[data-theme] .checkout-summary,
+html[data-theme] .detail-order-head,html[data-theme] .fav-hero,html[data-theme] #ravoDrop,
+html[data-theme] .delivery-selected{background:var(--hero);color:#fff}
+html[data-theme] .gold{color:var(--gold)}
+html[data-theme] .flash-card{color:var(--text)}
+html[data-theme] .flash-name,html[data-theme] .flash-price{color:var(--text)}
+
+/* акцентные кнопки */
+html[data-theme] .add-btn,html[data-theme] .main-btn,html[data-theme] .checkout,html[data-theme] .detail-cart,
+html[data-theme] .pickup-select,html[data-theme] .flash-add,html[data-theme] .repeat-btn,html[data-theme] .bonus-max,
+html[data-theme] .login-btn,html[data-theme] .fav-empty-btn,html[data-theme] .fav-action-main,html[data-theme] .delivery-tab.active,
+html[data-theme] .category.active,html[data-theme] .saved-card-btn.primary,html[data-theme] #ravoDropOpen{
+  background:var(--accent-bg)!important;color:var(--accent-ink)!important;border-color:transparent}
+html[data-theme] .logo-r,html[data-theme] .account-icon,html[data-theme] .pickup-logo{background:var(--accent-bg);color:var(--accent-ink)}
+html[data-theme] .profile-avatar,html[data-theme] .profile-v3-avatar,html[data-theme] .avatar-preview{background:var(--accent-bg);color:var(--accent-ink)}
+html[data-theme] .flash-live,html[data-theme] .fav-count-pill,html[data-theme] .ravo-v3-reward,html[data-theme] .status-pill{
+  background:var(--accent-bg);color:var(--accent-ink)}
+html[data-theme] .nav-btn.active{color:var(--accent)}
+html[data-theme] .nav-btn.active:before{background:var(--accent-bg)}
+html[data-theme] .ravo-v3-bar span,html[data-theme] .ravo-progress span,html[data-theme] .ravo-level-bar span,
+html[data-theme] .ravo-profile-complete span{background:var(--accent-bg)}
+html[data-theme] .bonus-switch.active,html[data-theme] .ravo-v3-switch.on{background:var(--accent)}
+html[data-theme] .bonus-number,html[data-theme] .ravo-v3-xp,html[data-theme] .ravo-bonus-count{color:var(--accent)}
+html[data-theme] .bonus-box .bonus-number{color:#fff}
+html[data-theme] .pickup-point.selected-pickup{border-color:var(--accent)}
+html[data-theme] #toast{background:var(--surface2);color:var(--text);box-shadow:var(--shadow)}
+html[data-theme="dark"] .modal.show{background:rgba(8,4,16,.62)}
+html[data-theme="dark"] .modal-box{box-shadow:0 0 40px rgba(172,144,255,.10)}
+
+/* переключатель тем в настройках */
+.rt-seg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:12px}
+.rt-seg button{border-radius:14px;padding:12px 4px;font-weight:800;font-size:12px;line-height:1.35;
+  background:var(--surface2,#eee);color:var(--text,#111);border:1.5px solid transparent}
+.rt-seg button span{display:block;font-size:20px;margin-bottom:3px}
+.rt-seg button.on{border-color:var(--accent,#c9527f);box-shadow:0 0 0 3px rgba(201,82,127,.14)}
+</style>
+
+<script id="ravo-theme-js">
+(function(){
+  var KEY='ravoThemeMode';
+  var mq=window.matchMedia?window.matchMedia('(prefers-color-scheme: dark)'):null;
+  var root=document.documentElement;
+
+  function mode(){var m=localStorage.getItem(KEY);return(m==='light'||m==='dark'||m==='system')?m:'system'}
+  function resolved(m){return m==='system'?((mq&&mq.matches)?'dark':'light'):m}
+
+  function apply(animate){
+    var t=resolved(mode());
+    if(animate){root.classList.add('rt-anim');clearTimeout(window.__rtAnim);
+      window.__rtAnim=setTimeout(function(){root.classList.remove('rt-anim')},550)}
+    root.setAttribute('data-theme',t);
+    document.body.classList.remove('ravo-dark'); /* старая тёмная тема больше не нужна */
+    var meta=document.querySelector('meta[name="theme-color"]');
+    if(meta)meta.setAttribute('content',t==='dark'?'#120c1c':'#fcf4f2');
+  }
+
+  window.setRavoTheme=function(m){
+    localStorage.setItem(KEY,m);
+    localStorage.setItem('ravoDarkMode',m==='dark'?'1':'0');
+    apply(true);
+    paintSeg();
+  };
+
+  function paintSeg(){
+    var m=mode();
+    document.querySelectorAll('.rt-seg button').forEach(function(b){
+      b.classList.toggle('on',b.getAttribute('data-m')===m)});
+  }
+
+  /* следим за системной темой, пока выбран режим «Системная» */
+  if(mq){var h=function(){if(mode()==='system')apply(true)};
+    mq.addEventListener?mq.addEventListener('change',h):mq.addListener(h)}
+
+  /* старый переключатель тёмной темы не должен её включать */
+  var oldToggle=window.toggleRavoSetting;
+  if(oldToggle){window.toggleRavoSetting=function(k){
+    if(k==='ravoDarkMode'){return}
+    var r=oldToggle.apply(this,arguments);apply(false);return r}}
+
+  /* в настройках заменяем старый тумблер тёмной темы на выбор из трёх */
+  var oldOpen=window.openSettings;
+  window.openSettings=function(){
+    var r=oldOpen.apply(this,arguments);
+    var old=document.querySelector('#settingsModal button[onclick*="ravoDarkMode"]');
+    if(old){
+      var seg=document.createElement('div');
+      seg.className='rt-seg';
+      seg.innerHTML=
+        '<button data-m="light" onclick="setRavoTheme(\'light\')"><span>☀️</span>Светлая</button>'+
+        '<button data-m="dark" onclick="setRavoTheme(\'dark\')"><span>🌙</span>Тёмная</button>'+
+        '<button data-m="system" onclick="setRavoTheme(\'system\')"><span>📱</span>Системная</button>';
+      old.parentNode.replaceChild(seg,old);
+      paintSeg();
+    }
+    return r;
+  };
+
+  var oldReset=window.resetRavoSettings;
+  if(oldReset){window.resetRavoSettings=function(){
+    localStorage.removeItem(KEY);var r=oldReset.apply(this,arguments);apply(true);return r}}
+
+  apply(false);
+})();
+</script>
+<!-- ===== конец патча тем ===== -->
 </body>
 </html>
