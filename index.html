@@ -1789,52 +1789,213 @@ button:active{
 
 </style>
 
-<style id="ravo-v3-style">
-/* =========================
-   RAVO V3 — PROFILE + SETTINGS
-========================= */
-.profile-v3-hero{background:linear-gradient(135deg,#111 0%,#1d1d1d 55%,#3b321c 140%);color:#fff;border-radius:28px;padding:18px;margin-bottom:12px;position:relative;overflow:hidden;box-shadow:0 14px 36px rgba(0,0,0,.14)}
-.profile-v3-hero:after{content:"R";position:absolute;right:-18px;bottom:-58px;font-size:210px;line-height:1;font-weight:950;color:rgba(212,175,55,.07);pointer-events:none}
-.profile-v3-main{display:flex;align-items:center;gap:13px;position:relative;z-index:1}
-.profile-v3-avatar{width:78px;height:78px;border-radius:24px;background:#d4af37;color:#111;display:flex;align-items:center;justify-content:center;overflow:hidden;font-size:34px;font-weight:950;box-shadow:0 8px 24px rgba(0,0,0,.18);flex-shrink:0}
-.profile-v3-avatar img{width:100%;height:100%;object-fit:cover}
-.profile-v3-name{font-size:23px;font-weight:950;line-height:1.05}.profile-v3-phone{font-size:12px;color:#aaa;margin-top:6px}.profile-v3-email{font-size:11px;color:#777;margin-top:3px}
-.profile-v3-edit{margin-left:auto;background:rgba(255,255,255,.1);color:#d4af37;border:1px solid rgba(212,175,55,.22);border-radius:13px;padding:9px 11px;font-weight:850}
-.profile-v3-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px;position:relative;z-index:1}.profile-v3-stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.08);border-radius:15px;padding:10px}.profile-v3-stat b{display:block;font-size:18px}.profile-v3-stat span{display:block;color:#aaa;font-size:10px;margin-top:3px}
-.ravo-v3-level{background:#fff;border-radius:22px;padding:16px;margin-bottom:11px;box-shadow:0 7px 24px rgba(0,0,0,.07)}
-.ravo-v3-level-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}.ravo-v3-kicker{font-size:10px;color:#999;letter-spacing:1px;font-weight:850}.ravo-v3-level-name{font-size:20px;font-weight:950;margin-top:3px}.ravo-v3-xp{color:#9a7b10;font-weight:900;font-size:12px}
-.ravo-v3-bar{height:9px;background:#eee;border-radius:20px;overflow:hidden;margin-top:12px}.ravo-v3-bar span{display:block;height:100%;background:linear-gradient(90deg,#b8901d,#d4af37);border-radius:20px;transition:width .6s ease}.ravo-v3-level-bottom{display:flex;justify-content:space-between;margin-top:8px;color:#888;font-size:11px}
-.ravo-v3-task{background:linear-gradient(135deg,#fffaf0,#fff);border:1px solid #f0e4bd;border-radius:22px;padding:16px;margin-bottom:11px}.ravo-v3-task-head{display:flex;justify-content:space-between;align-items:center;gap:10px}.ravo-v3-task-title{font-size:17px;font-weight:950}.ravo-v3-reward{background:#111;color:#d4af37;border-radius:999px;padding:7px 10px;font-size:11px;font-weight:900}.ravo-v3-task-text{font-size:12px;color:#777;margin-top:5px}.ravo-v3-task-dots{display:flex;gap:7px;margin-top:13px}.ravo-v3-task-dot{height:8px;flex:1;background:#e8e8e8;border-radius:99px}.ravo-v3-task-dot.done{background:#d4af37}
-.ravo-v3-achievements{background:#fff;border-radius:22px;padding:16px;margin-bottom:11px;box-shadow:0 7px 24px rgba(0,0,0,.06)}.ravo-v3-ach-title{font-size:17px;font-weight:950;margin-bottom:12px}.ravo-v3-ach-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.ravo-v3-ach{background:#f5f5f5;border-radius:15px;padding:10px 5px;text-align:center;opacity:.42;filter:grayscale(1)}.ravo-v3-ach.unlocked{opacity:1;filter:none;background:#fffaf0;box-shadow:inset 0 0 0 1px #f0dfad}.ravo-v3-ach-icon{font-size:24px}.ravo-v3-ach-name{font-size:9px;font-weight:850;margin-top:4px}.ravo-v3-section-label{font-size:12px;color:#999;font-weight:900;letter-spacing:.7px;margin:17px 3px 8px;text-transform:uppercase}
-.ravo-v3-settings-group{background:#fff;border-radius:20px;overflow:hidden;margin-bottom:12px}.ravo-v3-setting{width:100%;min-height:61px;background:#fff;display:flex;align-items:center;gap:12px;padding:11px 15px;text-align:left;border-bottom:1px solid #eee}.ravo-v3-setting:last-child{border-bottom:0}.ravo-v3-setting-icon{width:37px;height:37px;border-radius:12px;background:#f2f2f2;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0}.ravo-v3-setting-main{flex:1;min-width:0}.ravo-v3-setting-title{font-weight:800;font-size:14px}.ravo-v3-setting-sub{font-size:11px;color:#999;margin-top:3px}.ravo-v3-switch{width:48px;height:28px;border-radius:20px;background:#ddd;position:relative;flex-shrink:0;transition:.2s}.ravo-v3-switch:after{content:"";position:absolute;width:22px;height:22px;border-radius:50%;background:#fff;left:3px;top:3px;box-shadow:0 1px 5px rgba(0,0,0,.18);transition:.2s}.ravo-v3-switch.on{background:#d4af37}.ravo-v3-switch.on:after{left:23px}
-.ravo-dark{background:#101010!important;color:#f5f5f5!important}.ravo-dark .header,.ravo-dark .bottom-nav{background:rgba(20,20,20,.96)!important;border-color:#292929!important}.ravo-dark .search input{background:#242424;color:#fff}.ravo-dark .product-card,.ravo-dark .profile-card,.ravo-dark .ravo-v3-level,.ravo-dark .ravo-v3-achievements,.ravo-dark .ravo-v3-settings-group,.ravo-dark .ravo-v3-task,.ravo-dark .empty,.ravo-dark .category{background:#1b1b1b!important;color:#fff;border-color:#292929}.ravo-dark .profile-item,.ravo-dark .ravo-v3-setting{background:#1b1b1b!important;color:#fff;border-color:#292929}.ravo-dark .profile-item-sub,.ravo-dark .ravo-v3-setting-sub{color:#888}.ravo-dark .profile-icon,.ravo-dark .ravo-v3-setting-icon{background:#292929}.ravo-dark .fav-chip,.ravo-dark .fav-empty{background:#1b1b1b;color:#fff;border-color:#333}.ravo-dark .modal-box{background:#1b1b1b;color:#fff}.ravo-dark .modal-head{background:#1b1b1b;border-color:#333}.ravo-dark .form-input{background:#242424;color:#fff;border-color:#444}.ravo-dark .secondary-btn{background:#292929;color:#fff}.ravo-dark .ravo-v3-task{background:linear-gradient(135deg,#282516,#1b1b1b)}
-.ravo-compact .product-image{height:150px}.ravo-compact .product-info{padding:9px}.ravo-compact .product-card{border-radius:15px}
-.ravo-edit-email{margin-top:13px}.ravo-profile-complete{height:7px;background:rgba(255,255,255,.12);border-radius:99px;overflow:hidden;margin-top:12px}.ravo-profile-complete span{display:block;height:100%;background:#d4af37;border-radius:99px}.ravo-profile-complete-text{font-size:10px;color:#aaa;margin-top:5px}
-@media(min-width:700px){.profile-v3-hero,.ravo-v3-level,.ravo-v3-task,.ravo-v3-achievements{max-width:900px;margin-left:auto;margin-right:auto}.ravo-v3-ach-grid{grid-template-columns:repeat(4,1fr)}}
-</style>
+:root {
+  --ivory: #F0E8E3;
+  --paper: #F8F4F0;
+  --sand: #D2BDAA;
+  --rose: #B58D91;
+  --burgundy: #704D55;
+  --espresso: #332D2C;
+  --muted: #91847D;
+  --line: #DFD2C9;
 
-<style id="ravo-v4-motion-css">
-/* ===== RAVO V4 LAUNCH ===== */
-#ravoLaunch{position:fixed;inset:0;z-index:999999;background:#111;display:flex;align-items:center;justify-content:center;overflow:hidden;opacity:1;transition:opacity .8s cubic-bezier(.22,1,.36,1)}
-#ravoLaunch.ravo-launch-hide{opacity:0;pointer-events:none}
-.ravo-launch-inner{text-align:center;position:relative;transform:translateY(8px)}
-.ravo-launch-loading{font-size:13px;letter-spacing:4px;color:rgba(255,255,255,.55);text-transform:uppercase;opacity:0;animation:ravoLoadText .7s ease forwards}
-.ravo-launch-mark{width:82px;height:82px;margin:18px auto 15px;border-radius:24px;background:linear-gradient(145deg,#d4af37,#9d7b16);display:flex;align-items:center;justify-content:center;color:#111;font-size:49px;font-weight:900;box-shadow:0 0 0 rgba(212,175,55,0),0 0 55px rgba(212,175,55,.2);opacity:0;transform:scale(.72) rotate(-8deg);animation:ravoMarkIn 1s .45s cubic-bezier(.16,1,.3,1) forwards,ravoMarkGlow 1.8s 1.2s ease-in-out infinite alternate}
-.ravo-launch-name{font-size:38px;font-weight:900;letter-spacing:8px;color:#fff;opacity:0;transform:translateY(12px);animation:ravoNameIn .8s 1s cubic-bezier(.16,1,.3,1) forwards}
-.ravo-launch-tag{margin-top:10px;font-size:13px;letter-spacing:1.5px;color:rgba(255,255,255,.58);opacity:0;transform:translateY(8px);animation:ravoTagIn .8s 1.35s cubic-bezier(.16,1,.3,1) forwards}
-.ravo-launch-line{height:2px;width:0;margin:20px auto 0;background:#d4af37;box-shadow:0 0 14px rgba(212,175,55,.55);animation:ravoLineIn .9s 1.55s cubic-bezier(.16,1,.3,1) forwards}
-@keyframes ravoLoadText{to{opacity:1}}
-@keyframes ravoMarkIn{to{opacity:1;transform:scale(1) rotate(0);box-shadow:0 0 35px rgba(212,175,55,.28)}}
-@keyframes ravoMarkGlow{to{box-shadow:0 0 45px rgba(212,175,55,.38)}}
-@keyframes ravoNameIn{to{opacity:1;transform:translateY(0)}}
-@keyframes ravoTagIn{to{opacity:1;transform:translateY(0)}}
-@keyframes ravoLineIn{to{width:100px}}
-/* ===== PRODUCT PRESS ===== */
-.ravo-product-press{animation:ravoProductPress .42s cubic-bezier(.16,1,.3,1)}
-@keyframes ravoProductPress{0%{transform:scale(1)}45%{transform:scale(.965)}100%{transform:scale(1.015)}}
-.ravo-product-opening{animation:ravoProductOpening .55s cubic-bezier(.16,1,.3,1)}
-@keyframes ravoProductOpening{0%{opacity:.55;transform:translateY(14px) scale(.97);filter:blur(2px)}100%{opacity:1;transform:none;filter:blur(0)}}
-@media(prefers-reduced-motion:reduce){#ravoLaunch *,.ravo-product-press,.ravo-product-opening{animation:none!important;transition:none!important}.ravo-launch-loading,.ravo-launch-mark,.ravo-launch-name,.ravo-launch-tag{opacity:1;transform:none}.ravo-launch-line{width:100px}}
+  --background: var(--paper);
+  --surface: #FFFCFA;
+  --text: var(--espresso);
+  --secondary: var(--muted);
+
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 28px;
+  --radius-xl: 34px;
+
+  --shadow-soft: 0 8px 30px rgba(51,45,44,.045);
+  --shadow-card: 0 14px 40px rgba(51,45,44,.075);
+
+  --ease-apple: cubic-bezier(.22,1,.36,1);
+  --spring: cubic-bezier(.34,1.56,.64,1);
+
+  --page-padding: 20px;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--background);
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: 'Manrope', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button, input, textarea, select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.page {
+  opacity: 0;
+  transform: translateY(10px);
+  transition:
+    opacity .32s var(--ease-apple),
+    transform .42s var(--ease-apple);
+  will-change: opacity, transform;
+}
+
+.page.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+h1, h2, h3, .brand-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+  letter-spacing: -.035em;
+  color: var(--espresso);
+}
+
+h1 {
+  font-size: clamp(36px, 9vw, 52px);
+  line-height: 1.02;
+}
+
+h2 {
+  font-size: 32px;
+  line-height: 1.08;
+}
+
+h3 {
+  font-size: 25px;
+  line-height: 1.15;
+}
+
+p {
+  line-height: 1.65;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.product-card {
+  background: var(--surface);
+  border: 1px solid rgba(223,210,201,.65);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  transition:
+    transform .35s var(--ease-apple),
+    box-shadow .35s var(--ease-apple);
+}
+
+.product-card:active {
+  transform: scale(.975);
+}
+
+.product-card img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  background: var(--ivory);
+}
+
+button {
+  transition:
+    transform .24s var(--spring),
+    opacity .2s ease,
+    background .25s ease,
+    box-shadow .25s ease;
+}
+
+button:active {
+  transform: scale(.96);
+}
+
+.primary-button {
+  background: var(--burgundy);
+  color: #fff;
+  border: 0;
+  border-radius: 999px;
+  min-height: 54px;
+  padding: 0 25px;
+  font-weight: 600;
+  box-shadow: 0 7px 20px rgba(112,77,85,.16);
+}
+
+.primary-button:active {
+  background: var(--espresso);
+}
+
+input, textarea, select {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  color: var(--espresso);
+  padding: 14px 16px;
+  outline: none;
+  transition:
+    border-color .25s ease,
+    box-shadow .25s ease;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: var(--rose);
+  box-shadow: 0 0 0 4px rgba(181,141,145,.13);
+}
+
+.modal {
+  border-radius: var(--radius-xl);
+  background: rgba(255,252,250,.94);
+  backdrop-filter: blur(24px) saturate(160%);
+  -webkit-backdrop-filter: blur(24px) saturate(160%);
+  border: 1px solid rgba(255,255,255,.7);
+  box-shadow: 0 24px 80px rgba(51,45,44,.16);
+}
+
+#toast {
+  background: rgba(51,45,44,.92);
+  color: white;
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 999px;
+  padding: 13px 20px;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow: 0 10px 35px rgba(51,45,44,.2);
+}
+
+nav, .bottom-nav, .tab-bar {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+@media (hover: hover) {
+  .product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-card);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
+
 </style>
 
 </head>
